@@ -17,4 +17,7 @@ def lambda_handler(event, context):
 
     """
     # replace this code
-    return {"eur": {"rate": 1.08167213, "reverse_rate": 0.924495}}
+    for key, val in event.items():
+        print(val)
+        return val["reverse_rate"]
+    # return {"eur": {"rate": 1.08167213, "reverse_rate": 0.924495}}
